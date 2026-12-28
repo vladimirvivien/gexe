@@ -19,9 +19,9 @@ func Variables() *vars.Variables {
 }
 
 // Envs declares environment variables using
-// a multi-line space-separated list:
+// a KEY=VALUE string for each variable:
 //
-//	Envs("GOOS=linux GOARCH=amd64")
+//	Envs("GOOS=linux", "GOARCH=amd64")
 //
 // Environment vars can be used in string values
 // using Eval("building for os=$GOOS")
